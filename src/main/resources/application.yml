@@ -1,0 +1,20 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: recharge-test-whatsapp
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/recharge_city_db
+      auto-index-creation: true
+
+twilio:
+  accountSid: dummy_sid_value
+  authToken: dummy_token_value
+  whatsappFrom: whatsapp:+14155238886
+  smsFrom: +1234567890
+
+  exception-codes:
+    invalidPhoneNumberExceptionCode: 21211
+    invalidPhoneNumberUnsupportedCountry: 21612
